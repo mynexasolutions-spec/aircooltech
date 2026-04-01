@@ -166,7 +166,7 @@ const ServicesPage = () => {
         {servicesData.map((service, index) => (
           <section key={service.id} className={`service-detail-section ${index % 2 !== 0 ? 'bg-light-primary' : ''}`}>
             <div className="container">
-              <div className="service-detail-flex">
+              <div className={`service-detail-grid ${service.reversed ? 'reversed' : ''}`}>
                 <motion.div 
                   initial={{ opacity: 0, x: service.reversed ? 50 : -50 }}
                   whileInView={{ opacity: 1, x: 0 }}

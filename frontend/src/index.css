@@ -152,6 +152,10 @@
   gap: 2rem;
 }
 
+.about-values-grid {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
 .why-grid > div {
   background: white;
   border: 1px solid #e2e8f0;
@@ -265,6 +269,10 @@
   .why-grid {
     grid-template-columns: 1fr;
   }
+
+  .about-values-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
 }
 
 @media (max-width: 768px) {
@@ -314,6 +322,10 @@
     padding: 1.5rem;
   }
 
+  .about-values-grid {
+    grid-template-columns: 1fr;
+  }
+
   .why-grid img {
     height: 150px;
   }
@@ -357,6 +369,42 @@
   gap: 2rem;
   max-width: 1200px;
   margin: 0 auto;
+}
+
+@media (max-width: 1024px) {
+  .guide-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 768px) {
+  .guide-sec {
+    padding: 2.4rem 0 1.8rem;
+  }
+
+  .guide-sec .h2 {
+    font-size: 1.75rem;
+  }
+
+  .guide-grid {
+    grid-template-columns: 1fr;
+    gap: 1.2rem;
+    padding: 0 1rem;
+  }
+
+  .gc-img {
+    height: 200px;
+  }
+}
+
+@media (max-width: 480px) {
+  .gc-img {
+    height: 180px;
+  }
+
+  .gc-txt {
+    padding: 1.1rem;
+  }
 }
 .guide-card {
   background: #fff;
@@ -621,6 +669,17 @@ a {
   gap: 20px;
   align-items: flex-start;
   margin-bottom: 2rem;
+}
+
+.map-card {
+  width: 100%;
+}
+
+.contact-map-embed {
+  width: 100%;
+  height: 220px;
+  min-height: 220px;
+  display: block;
 }
 
 /* Mobile Icon Showcase */
@@ -2396,8 +2455,8 @@ select.form-control {
   .navbar {
     top: 8px; /* Fixed at top */
     width: 95%;
-    padding: 1.2rem; /* Increased height */
-    border-radius: 20px;
+    padding: 0.78rem 1rem;
+    border-radius: 999px;
     background: rgba(255, 255, 255, 0.15);
     backdrop-filter: blur(20px);
     -webkit-backdrop-filter: blur(20px);
@@ -2413,7 +2472,7 @@ select.form-control {
   }
 
   .nav-logo img {
-    height: 38px;
+    height: 36px;
   }
 
   /* Hero mobile */
@@ -2794,8 +2853,8 @@ select.form-control {
   .navbar {
     top: 6px; /* High for small phones */
     width: 96%;
-    padding: 1rem 0.8rem; /* Increased vertical padding */
-    border-radius: 16px;
+    padding: 0.68rem 0.85rem;
+    border-radius: 999px;
     background: rgba(255, 255, 255, 0.15);
     backdrop-filter: blur(20px);
     -webkit-backdrop-filter: blur(20px);
@@ -2807,7 +2866,7 @@ select.form-control {
   }
 
   .nav-logo img {
-    height: 64px !important;
+    height: 33px !important;
     width: auto !important;
   }
 
@@ -2975,6 +3034,7 @@ select.form-control {
 
 .service-detail-section {
   padding: 4.5rem 0;
+  overflow-x: clip;
 }
 
 .service-detail-grid {
@@ -3296,10 +3356,6 @@ select.form-control {
 }
 
 @media (max-width: 900px) {
-  .services-page {
-    padding-top: 76px;
-  }
-
   .services-hero {
     min-height: 260px;
   }

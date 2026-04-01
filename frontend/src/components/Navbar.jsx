@@ -59,7 +59,7 @@ const Navbar = () => {
             animate={{ opacity: 1, y: 0, scale: 1 }}
             exit={{ opacity: 0, y: -20, scale: 0.95 }}
             transition={{ duration: 0.3, ease: [0.16, 1, 0.3, 1] }}
-            style={{ position: 'fixed', top: '100px', left: '15px', right: '15px', padding: '20px', borderRadius: '20px', background: 'rgba(255,255,255,0.95)', zIndex: 999, boxShadow: '0 20px 40px rgba(0,0,0,0.1)', display: 'flex', flexDirection: 'column', gap: '15px' }}
+            style={{ position: 'fixed', top: '88px', left: '15px', right: '15px', padding: '20px', borderRadius: '20px', background: 'rgba(255,255,255,0.95)', zIndex: 999, boxShadow: '0 20px 40px rgba(0,0,0,0.1)', display: 'flex', flexDirection: 'column', gap: '15px' }}
           >
             <Link to="/" style={{ fontWeight: 600, padding: '10px', borderBottom: '1px solid #eee', color: 'var(--dark-text)' }}>Home</Link>
             <Link to="/services" style={{ fontWeight: 600, padding: '10px', borderBottom: '1px solid #eee', color: 'var(--dark-text)' }}>Services</Link>

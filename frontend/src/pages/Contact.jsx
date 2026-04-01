@@ -29,15 +29,23 @@ const Contact = () => {
 
   return (
     <PageTransition>
+    {/* Banner Section (matches Services page) */}
+    <section className="services-hero">
+      <div className="container">
+        <motion.div 
+          initial={{ opacity: 0, y: 30 }}
+          animate={{ opacity: 1, y: 0 }}
+          className="services-hero-content text-center"
+        >
+          <h1 className="hero-title">Contact Us</h1>
+          <p className="hero-desc services-hero-desc">
+            Have a question or need emergency AC repair? We are available 7 days a week from 8 AM to 8 PM. Drop us a message or call directly.
+          </p>
+        </motion.div>
+      </div>
+    </section>
     <section className="page-gradient-bg contact-page-section">
       <div className="container">
-      <div className="text-center padding-bottom-large">
-        <h4 className="section-subtitle text-secondary">GET IN TOUCH</h4>
-        <h2 className="section-title text-dark">Contact Us</h2>
-        <p className="text-muted text-max-width" style={{ maxWidth: '600px', margin: '0 auto' }}>
-          Have a question or need emergency AC repair? We are available 7 days a week from 8 AM to 8 PM. Drop us a message or call directly.
-        </p>
-      </div>
 
       <div className="grid-2 align-start">
         <motion.div 
@@ -59,18 +67,20 @@ const Contact = () => {
 
           {/* Location Maps */}
           <div className="contact-item-row" style={{ marginTop: '2rem', flexDirection: 'column', gap: '1.5rem' }}>
-            <div>
+            <div className="map-card">
               <p className="font-bold text-dark mb-2" style={{ fontWeight: '600' }}>JP Nagar 5th, Bangalore</p>
               <iframe
                 src="https://maps.google.com/maps?q=Jp%20nagar%205th%20bangalore&t=&z=15&ie=UTF8&iwloc=&output=embed"
+                className="contact-map-embed"
                 width="100%" height="220" style={{ border: 0, borderRadius: '12px' }} allowFullScreen="" loading="lazy" referrerPolicy="no-referrer-when-downgrade"
                 title="JP Nagar 5th, Bangalore Map"
               ></iframe>
             </div>
-            <div>
+            <div className="map-card">
               <p className="font-bold text-dark mb-2" style={{ fontWeight: '600' }}>Nagaraja Garden, J P Nagar Phase 5, J. P. Nagar, Bengaluru, Karnataka 560078</p>
               <iframe
                 src="https://maps.google.com/maps?q=Nagaraja%20Garden%2C%20J%20P%20Nagar%20Phase%205%2C%20J.%20P.%20Nagar%2C%20Bengaluru%2C%20Karnataka%20560078&t=&z=15&ie=UTF8&iwloc=&output=embed"
+                className="contact-map-embed"
                 width="100%" height="220" style={{ border: 0, borderRadius: '12px' }} allowFullScreen="" loading="lazy" referrerPolicy="no-referrer-when-downgrade"
                 title="Nagaraja Garden Map"
               ></iframe>

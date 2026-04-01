@@ -46,9 +46,13 @@ const About = () => (
   <main className="about-page">
     {/* Banner */}
     <section className="services-hero">
-      <div className="services-hero-content" style={{textAlign: 'center'}}>
-        <h1 className="hero-title">About Us</h1>
-        <p className="services-hero-desc" style={{marginTop: '1.1rem'}}>Our Mission<br />To elevate every indoor environment with technology-driven comfort and unwavering trust.</p>
+      <div className="container">
+        <div className="services-hero-content text-center">
+          <h1 className="hero-title">About Us</h1>
+          <p className="hero-desc services-hero-desc">
+            Our Mission<br />To elevate every indoor environment with technology-driven comfort and unwavering trust.
+          </p>
+        </div>
       </div>
     </section>
 
@@ -86,7 +90,7 @@ const About = () => (
           <h2 className="h2">What drives Air Cool Tech</h2>
           <p className="body">We believe that a repair service should be as stress-free as possible. That's why we focus on three core pillars.</p>
         </div>
-        <div className="why-grid" style={{display:'grid', gridTemplateColumns:'repeat(3, 1fr)', gap:'32px'}}>
+        <div className="why-grid about-values-grid">
           {values.map((v) => (
             <div className="ais-item center" style={{textAlign:'center'}} key={v.title}>
               <img src={v.img} style={{width:'100%', borderRadius:'12px', marginBottom:'20px'}} alt={v.title} />

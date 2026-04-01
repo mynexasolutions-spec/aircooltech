@@ -105,9 +105,13 @@ const CareGuide = () => {
     <main className="care-guide-page">
       {/* Banner */}
       <section className="services-hero">
-        <div className="services-hero-content" style={{textAlign: 'center'}}>
-          <h1 className="hero-title">The Care Guide</h1>
-          <p className="services-hero-desc" style={{marginTop: '1.1rem'}}>Self-Care For Appliances<br />Expert advice to keep your home running smoothly and efficiently.</p>
+        <div className="container">
+          <div className="services-hero-content text-center">
+            <h1 className="hero-title">The Care Guide</h1>
+            <p className="hero-desc services-hero-desc">
+              Self-Care For Appliances<br />Expert advice to keep your home running smoothly and efficiently.
+            </p>
+          </div>
         </div>
       </section>
 
