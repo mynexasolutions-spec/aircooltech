@@ -31,14 +31,15 @@ const Navbar = () => {
 
           <div className={`nav-links ${mobileMenuOpen ? 'open' : ''}`}>
             <Link to="/">Home</Link>
-            <a href="/#services">Services</a>
-            <a href="/#reviews">Reviews</a>
-            <a href="/#faq">FAQ</a>
+            <Link to="/services">Services</Link>
+            <Link to="/care-guide">The Care Guide</Link>
+            <Link to="/about">About</Link>
+            <Link to="/contact">Contact</Link>
           </div>
 
           <div className="nav-actions">
-            <Link to="/contact" className="btn btn-outline" style={{ padding: '0.6rem 1.4rem', fontSize: '0.95rem' }}>Contact Us</Link>
-            <Link to="/book" className="btn btn-primary" style={{ padding: '0.6rem 1.4rem', fontSize: '0.95rem' }}>Book Now</Link>
+            <a href="tel:+919999999999" className="btn btn-outline" style={{ padding: '0.6rem 1.4rem', fontSize: '0.95rem' }}>Call Now</a>
+            <Link to="/book" className="btn btn-primary" style={{ padding: '0.6rem 1.4rem', fontSize: '0.95rem' }}>Book Service</Link>
           </div>
 
           <div className={`hamburger ${mobileMenuOpen ? 'active' : ''}`} onClick={() => setMobileMenuOpen(!mobileMenuOpen)}>
@@ -61,11 +62,12 @@ const Navbar = () => {
             style={{ position: 'fixed', top: '100px', left: '15px', right: '15px', padding: '20px', borderRadius: '20px', background: 'rgba(255,255,255,0.95)', zIndex: 999, boxShadow: '0 20px 40px rgba(0,0,0,0.1)', display: 'flex', flexDirection: 'column', gap: '15px' }}
           >
             <Link to="/" style={{ fontWeight: 600, padding: '10px', borderBottom: '1px solid #eee', color: 'var(--dark-text)' }}>Home</Link>
-            <a href="/#services" style={{ fontWeight: 600, padding: '10px', borderBottom: '1px solid #eee', color: 'var(--dark-text)' }}>Services</a>
-            <a href="/#reviews" style={{ fontWeight: 600, padding: '10px', borderBottom: '1px solid #eee', color: 'var(--dark-text)' }}>Reviews</a>
-            <a href="/#faq" style={{ fontWeight: 600, padding: '10px', borderBottom: '1px solid #eee', color: 'var(--dark-text)' }}>FAQ</a>
+            <Link to="/services" style={{ fontWeight: 600, padding: '10px', borderBottom: '1px solid #eee', color: 'var(--dark-text)' }}>Services</Link>
+            <Link to="/care-guide" style={{ fontWeight: 600, padding: '10px', borderBottom: '1px solid #eee', color: 'var(--dark-text)' }}>The Care Guide</Link>
+            <Link to="/about" style={{ fontWeight: 600, padding: '10px', borderBottom: '1px solid #eee', color: 'var(--dark-text)' }}>About</Link>
             <Link to="/contact" style={{ fontWeight: 600, padding: '10px', borderBottom: '1px solid #eee', color: 'var(--dark-text)' }}>Contact</Link>
-            <Link to="/book" className="btn btn-primary" style={{ marginTop: '10px', textAlign: 'center' }}>Book Service Online</Link>
+            <a href="tel:+919999999999" className="btn btn-outline" style={{ marginTop: '10px', textAlign: 'center' }}>Call Now</a>
+            <Link to="/book" className="btn btn-primary" style={{ marginTop: '10px', textAlign: 'center' }}>Book Service</Link>
           </motion.div>
         )}
       </AnimatePresence>

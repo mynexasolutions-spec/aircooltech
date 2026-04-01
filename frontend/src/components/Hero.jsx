@@ -13,18 +13,18 @@ const Hero = () => {
           transition={{ duration: 0.8 }}
         >
           <h1 className="hero-title">
-            Expert <span className="hl">AC Servicing</span> & <span className="hl">Repairs</span> in Bareilly
+            Expert <span className="hl">AC Servicing</span> & <span className="hl">Repairs</span> in Bangalore
           </h1>
           <p className="hero-desc">
-            Professional repair, deep cleaning, gas refilling, and installation for all AC brands. Certified technicians with genuine spare parts at your doorstep.
+            Professional repair, deep cleaning, gas refilling, and installation for all AC brands. Certified technicians with genuine spare parts at your doorstep in Bangalore.
           </p>
 
           <div className="hero-cta-group">
             <div className="cta-row-main">
-              <a href="tel:9810103844" className="btn-hero-call">
-                <Phone size={20} /> Call: 9810103844
+              <a href="tel:8630872674" className="btn-hero-call">
+                <Phone size={20} /> Call: 8630872674
               </a>
-              <a href="https://wa.me/919810103844" className="btn-hero-wa" target="_blank" rel="noopener noreferrer">
+              <a href="https://wa.me/918630872674" className="btn-hero-wa" target="_blank" rel="noopener noreferrer">
                 <MessageCircle size={22} className="wa-icon" fill="#22c55e" color="#22c55e" /> WhatsApp
               </a>
             </div>

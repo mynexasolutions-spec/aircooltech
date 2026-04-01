@@ -1,0 +1,47 @@
+# Node modules
+frontend/node_modules/
+
+# Python virtual environment
+.venv/
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Log files
+*.log
+
+# Vite/React build output
+frontend/dist/
+
+# VSCode settings
+.vscode/
+
+# Environment variables
+.env
+.env.*
+
+# Mac system files
+__MACOSX/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# npm logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Coverage reports
+coverage/
+
+# Misc
+*.swp
+*.swo
+
+# JetBrains IDEs
+.idea/
+
+# Windows system files
+Desktop.ini

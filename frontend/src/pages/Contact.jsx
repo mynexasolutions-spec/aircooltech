@@ -15,7 +15,8 @@ const Contact = () => {
       '',
       `Name: ${data.name}`,
       `Phone: ${data.phone}`,
-      `Query: ${data.message}`,
+      `Area in Bangalore: ${data.area}`,
+      `Additional Details: ${data.details || 'Not provided'}`,
     ].join('\n');
 
     openWhatsAppWithMessage(message);
@@ -50,23 +51,38 @@ const Contact = () => {
             <div className="icon-wrap bg-light-primary"><Phone className="text-primary"/></div>
             <div>
               <p className="font-bold text-dark mb-2" style={{ fontWeight: '600' }}>Call Us Directly</p>
-              <p className="text-muted"><a href="tel:9810103844">+91-9810103844</a></p>
+              <p className="text-muted"><a href="tel:8630872674">8630872674</a></p>
+              <p className="text-muted"><a href="tel:7417922423">7417922423</a></p>
             </div>
           </div>
           
-          <div className="contact-item-row">
-            <div className="icon-wrap bg-light-secondary"><Mail className="text-secondary"/></div>
+
+          {/* Location Maps */}
+          <div className="contact-item-row" style={{ marginTop: '2rem', flexDirection: 'column', gap: '1.5rem' }}>
             <div>
-              <p className="font-bold text-dark mb-2" style={{ fontWeight: '600' }}>Email Address</p>
-              <p className="text-muted">support@perfectac.in</p>
+              <p className="font-bold text-dark mb-2" style={{ fontWeight: '600' }}>JP Nagar 5th, Bangalore</p>
+              <iframe
+                src="https://maps.google.com/maps?q=Jp%20nagar%205th%20bangalore&t=&z=15&ie=UTF8&iwloc=&output=embed"
+                width="100%" height="220" style={{ border: 0, borderRadius: '12px' }} allowFullScreen="" loading="lazy" referrerPolicy="no-referrer-when-downgrade"
+                title="JP Nagar 5th, Bangalore Map"
+              ></iframe>
+            </div>
+            <div>
+              <p className="font-bold text-dark mb-2" style={{ fontWeight: '600' }}>Nagaraja Garden, J P Nagar Phase 5, J. P. Nagar, Bengaluru, Karnataka 560078</p>
+              <iframe
+                src="https://maps.google.com/maps?q=Nagaraja%20Garden%2C%20J%20P%20Nagar%20Phase%205%2C%20J.%20P.%20Nagar%2C%20Bengaluru%2C%20Karnataka%20560078&t=&z=15&ie=UTF8&iwloc=&output=embed"
+                width="100%" height="220" style={{ border: 0, borderRadius: '12px' }} allowFullScreen="" loading="lazy" referrerPolicy="no-referrer-when-downgrade"
+                title="Nagaraja Garden Map"
+              ></iframe>
             </div>
           </div>
           
           <div className="contact-item-row">
             <div className="icon-wrap bg-light-primary"><MapPin className="text-primary"/></div>
             <div>
-              <p className="font-bold text-dark mb-2" style={{ fontWeight: '600' }}>Our Office</p>
-              <p className="text-muted">Bareilly, Uttar Pradesh</p>
+              <p className="font-bold text-dark mb-2" style={{ fontWeight: '600' }}>Our Locations</p>
+              <p className="text-muted">JP Nagar 5th, Bangalore</p>
+              <p className="text-muted">Nagaraja Garden, J P Nagar Phase 5, J. P. Nagar, Bengaluru, Karnataka 560078</p>
             </div>
           </div>
         </motion.div>
@@ -85,23 +101,28 @@ const Contact = () => {
           ) : (
              <form onSubmit={handleSubmit(onSubmit)}>
                 <div className="input-group">
-                  <label className="input-label">Full Name</label>
-                  <input type="text" className="form-control" {...register('name', { required: 'Name is required' })} placeholder="Enter your full name" />
+                  <label className="input-label">Your Name</label>
+                  <input type="text" className="form-control" {...register('name', { required: 'Name is required' })} placeholder="Enter your name" />
                   {errors.name && <span className="error-msg">{errors.name.message}</span>}
                 </div>
-                
+
                 <div className="input-group">
                   <label className="input-label">Phone Number</label>
-                  <input type="tel" className="form-control" {...register('phone', { required: 'Phone number is required', pattern: { value: /^[0-9]{10}$/, message: 'Invalid 10-digit number' } })} placeholder="+91" />
+                  <input type="tel" className="form-control" {...register('phone', { required: 'Phone number is required', pattern: { value: /^[0-9]{10}$/, message: 'Invalid 10-digit number' } })} placeholder="10-digit mobile number" />
                   {errors.phone && <span className="error-msg">{errors.phone.message}</span>}
                 </div>
-                
+
                 <div className="input-group">
-                  <label className="input-label">Message</label>
-                  <textarea className="form-control" rows="4" {...register('message', { required: 'Please enter your query' })} placeholder="How can we help you?"></textarea>
-                  {errors.message && <span className="error-msg">{errors.message.message}</span>}
+                  <label className="input-label">Your Area in Bangalore</label>
+                  <input type="text" className="form-control" {...register('area', { required: 'Area is required' })} placeholder="e.g. JP Nagar, Indiranagar" />
+                  {errors.area && <span className="error-msg">{errors.area.message}</span>}
                 </div>
-                
+
+                <div className="input-group">
+                  <label className="input-label">Additional Details (optional)</label>
+                  <textarea className="form-control" rows="3" {...register('details')} placeholder="Any extra info or request"></textarea>
+                </div>
+
                 <button type="submit" className="btn btn-primary lg" style={{ width: '100%' }}>Send Message</button>
              </form>
           )}

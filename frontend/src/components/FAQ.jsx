@@ -3,11 +3,46 @@ import { ChevronDown, ChevronUp } from 'lucide-react';
 import { motion, AnimatePresence } from 'framer-motion';
 
 const faqs = [
-  { q: "What areas do you cover in Bareilly?", a: "We cover most major areas across Bareilly and nearby localities. Our technicians are stationed for fast dispatch and same-day service wherever possible." },
-  { q: "Is there any visiting charge if I don't proceed with repair?", a: "We charge a nominal visiting fee of ₹350. If you decide to proceed with the repair or service, this fee is completely waived off from the total bill." },
-  { q: "Do you use genuine spare parts?", a: "Yes, absolutely. We source our parts directly from OEMs (Original Equipment Manufacturers). We provide genuine parts with a warranty so you have complete peace of mind." },
-  { q: "Do you provide any warranty on repairs?", a: "Yes! All our repairs and replaced parts carry a standard 30-day to 90-day warranty depending on the service/part. Please check with your technician for specifics on your replacement." },
-  { q: "How fast can you arrive for an emergency AC issue?", a: "We offer priority same-day service. In most cases, if you book before 4 PM, our technician can arrive within 2 hours." }
+  {
+    q: "How quickly can a technician reach me?",
+    a: "Our average response time is under 2 hours for most areas in Bangalore. In peak summer (April–June) it may be up to 3 hours. After booking, you receive the technician's name and live tracking via WhatsApp."
+  },
+  {
+    q: "What warranty do you provide on repairs?",
+    a: "All repairs come with a 90-day service warranty. If the same issue recurs within this period, we fix it at no additional cost. Spare parts also carry the manufacturer's warranty on top of ours."
+  },
+  {
+    q: "Do you use genuine original spare parts?",
+    a: "Yes, always. We source only OEM (Original Equipment Manufacturer) approved spare parts. We never use duplicates or low-quality components, ensuring your appliance performs reliably for years after every repair."
+  },
+  {
+    q: "How is the service charge calculated?",
+    a: "There's a nominal visit/inspection charge (₹199–₹299) which is waived if you proceed with the repair. Before any repair begins, our technician provides a complete cost breakdown. You only pay for what you approve."
+  },
+  {
+    q: "Do you service all AC and appliance brands?",
+    a: "Yes — our technicians are trained on all major brands: Daikin, LG, Samsung, Voltas, Blue Star, Carrier, Hitachi, O General, Mitsubishi, Panasonic, Whirlpool, Godrej, IFB, Bosch and more. Both older and latest models."
+  },
+  {
+    q: "What is an AMC and is it worth it?",
+    a: "An AMC (Annual Maintenance Contract) is a yearly plan covering scheduled visits, priority support and repair discounts. Customers typically save 40–60% compared to pay-per-service pricing, and it significantly extends appliance lifespan."
+  },
+  {
+    q: "Are services available on weekends and holidays?",
+    a: "Yes! Air Cool Tech Services operates 7 days a week including Sundays and public holidays. Premium AMC customers get emergency weekend support. We recommend early booking on Sundays as slots fill up quickly."
+  },
+  {
+    q: "How often should I service my AC?",
+    a: "We recommend servicing your AC at least twice a year — before and after summer (March and October). For heavily used or dusty environments, quarterly servicing is advisable. Regular servicing improves efficiency and lowers electricity bills."
+  },
+  {
+    q: "Do you handle commercial and office AC systems?",
+    a: "Absolutely — we specialize in VRV/VRF multi-split systems, cassette ACs and central cooling for offices, hotels, hospitals and malls. We offer customized AMC plans for businesses with dedicated account managers."
+  },
+  {
+    q: "What payment methods do you accept?",
+    a: "We accept all modes — cash, UPI (GPay, PhonePe, Paytm), net banking, debit/credit cards and bank transfers. Payment is made only after work is completed to your satisfaction. Digital invoice sent via WhatsApp/email."
+  }
 ];
 
 const FAQ = () => {

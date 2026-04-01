@@ -1,4 +1,4 @@
-export const WHATSAPP_NUMBER = '919810103844';
+export const WHATSAPP_NUMBER = '918630872674';
 
 export const buildWhatsAppUrl = (message) => {
   const encodedMessage = encodeURIComponent(message);

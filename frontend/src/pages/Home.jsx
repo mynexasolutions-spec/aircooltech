@@ -2,6 +2,7 @@ import React from 'react';
 import Hero from '../components/Hero';
 import Features from '../components/Features';
 import Services from '../components/Services';
+import AMCPlans from '../components/AMCPlans';
 import HowItWorks from '../components/HowItWorks';
 import Banner from '../components/Banner';
 import Reviews from '../components/Reviews';
@@ -15,6 +16,7 @@ const Home = () => {
       <Hero />
       <Features />
       <Services />
+      <AMCPlans />
       <Brands />
       <Banner />
       <HowItWorks />

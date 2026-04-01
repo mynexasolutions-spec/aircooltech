@@ -9,10 +9,10 @@ const Footer = () => {
         <div className="footer-grid">
           <div className="footer-brand">
             <Link to="/" className="pb-3 block" style={{ display: 'inline-flex', alignItems: 'center' }}>
-              <img src="/images/perfect-ac-logo.png" alt="Perfect Air Cool Logo" style={{ height: '45px', width: 'auto', objectFit: 'contain' }} />
+              <img src="/images/perfect-ac-logo.png" alt="Perfect Air Cool Logo" style={{ height: '90px', width: 'auto', objectFit: 'contain' }} />
             </Link>
             <p className="footer-desc mt-3">
-              Premium air conditioning services in Bareilly. We specialize in repair, installation, and deep cleaning for all major brands.
+              Premium air conditioning services in Bangalore. We specialize in repair, installation, and deep cleaning for all major brands.
             </p>
             <div className="social-links mt-4">
               <a href="#" className="social-icon"><Facebook size={20} /></a>
@@ -52,7 +52,8 @@ const Footer = () => {
                   <span className="contact-icon"><Phone size={18} /></span>
                   <div className="contact-text">
                     <span>Call Us</span>
-                    <strong><a href="tel:9810103844">+91 9810103844</a></strong>
+                    <strong><a href="tel:8630872674">8630872674</a></strong><br/>
+                    <strong><a href="tel:7417922423">7417922423</a></strong>
                   </div>
                 </div>
               </li>
@@ -69,8 +70,9 @@ const Footer = () => {
                 <div className="contact-item">
                   <span className="contact-icon"><MapPin size={18} /></span>
                   <div className="contact-text">
-                    <span>Location</span>
-                    <strong>Bareilly, Uttar Pradesh</strong>
+                    <span>Locations</span>
+                    <strong>JP Nagar 5th, Bangalore</strong><br/>
+                    <strong>Nagaraja Garden, J P Nagar Phase 5, J. P. Nagar, Bengaluru, Karnataka 560078</strong>
                   </div>
                 </div>
               </li>
@@ -78,18 +80,6 @@ const Footer = () => {
           </div>
         </div>
 
-        <div className="footer-map mt-4">
-          <iframe 
-            src="https://www.google.com/maps?q=Bareilly%2C%20Uttar%20Pradesh&output=embed" 
-            width="100%" 
-            height="350" 
-            style={{ border: 0, borderRadius: '20px' }} 
-            allowFullScreen="" 
-            loading="lazy" 
-            referrerPolicy="no-referrer-when-downgrade"
-            title="Perfect Air Cool Bareilly Location"
-          ></iframe>
-        </div>
 
         <div className="footer-bottom">
           <p style={{ textAlign: 'center' }}>
